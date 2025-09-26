@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    justify-content: space-between;
+}
+header{
+    display: flex;
+    align-items: center;
+    padding: 20px 50px;
+}
+header img{
+    height: 35px;
+}
+header ul{
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    list-style: none;
+    padding-left: 50px;
+}
+header ul li a{
+    padding: 10px 15px;
+    text-decoration: none;
+    color: black;
+    position: relative;
+    font-size: 18px;
+}
+header ul li a:not(last-of-type){
+    margin-right: 10px;
+}
+header ul li a::before{
+    content: '';
+    position: absolute;
+    top:100%;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #ea0000;
+    transition: 0.5s;
+}
+header ul li a:hover::before{
+    width: 100%;
+}
+.cover{
+    background-image: url('./cover.png');
+    height: 700px;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.cover .text{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 13%;
+    width: 60%;
+}
+.cover .text p{
+    font-size: 5.5rem;
+    line-height: 1.1;
+    color: #0b1c39;
+    font-weight: 500;
+}
+.cover .text button{
+    border: 0;
+    background-color: #4a4a4a;
+    color: white;
+    padding: 10px 20px;
+    font-size: 17px;
+    margin-top: 50px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+.content{
+    padding: 100px 13%;
+}
+.content h1{
+    margin-bottom: 20px;
+}
+.content .products{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.content .product{
+    text-align: center;
+}
+.content .product .info{
+    padding: 20px 0;
+}
+.content .info .title{
+    color: #0b1c39;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+.content .info .price{
+    color: #ea0000;
+    font-weight: 600;
+}
+footer{
+    background-color: #ea0000;
+    display: flex;
+    margin: 100px 13% 20px;
+}
+footer .box{
+    padding: 30px;
+    color: white;
+}
+footer img{
+    height: 50px;
+    margin-bottom: 10px;
+}
+footer .box p{
+    margin-top: 10px;
+    font-size: 14px;
+}
